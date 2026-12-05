@@ -74,4 +74,4 @@ Data.RegisterSpellCopy("PALADIN", "HOLY_LIGHT", "FLASH_OF_LIGHT", "Flash of Ligh
 
 Data.RegisterSpellCopy("PALADIN", "HAMMER_OF_WRATH", "JUDGEMENT", "Judgement", "Judges the nearest enemy with holy power.", { icon = "Interface\\Icons\\Spell_Holy_RighteousFury", cooldown = 1.35, damage = 28, speed = 370, count = 1, pierce = 2, size = 15, perRank = { damage = 8, cooldownMult = 0.93 } })
 
-Data.RegisterSpellCopy("PALADIN", "RAPTOR_STRIKE", "HOLY_STRIKE", "Holy Strike", "A WoW Forever holy weapon strike.", { icon = "Interface\\Icons\\Spell_Holy_CrusaderStrike", cooldown = 1.3, damage = 30, radius = 86, arcWidth = 1.6, perRank = { damage = 9, cooldownMult = 0.93, radiusMult = 1.06 } })
+Data.RegisterSpellCopy("PALADIN", "RAPTOR_STRIKE", "HOLY_STRIKE", "Holy Strike", "A WoW Forever holy weapon strike.", { icon = "Interface\\Icons\\Spell_Holy_CrusaderStrike", cooldown = 1.15, damage = 24, radius = 90, arcWidth = 2.0, perRank = { damage = 7, cooldownMult = 0.94, radiusMult = 1.05 } })

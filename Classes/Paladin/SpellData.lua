@@ -24,7 +24,7 @@ Add("SHIELDSWORN", "Shieldsworn", "spell_holy_devotionaura", "shield", 9, 24, { 
 Add("UNSEALED_WRATH", "Unsealed Wrath", "spell_holy_auraoflight", "projectile_nearest", 2.2, 72, { forceCrit = true })
 
 Data.CLASSES.PALADIN.startWeapon = "HOLY_LIGHT"
-Data.CLASSES.PALADIN.startWeapons = { "DEVOTION_AURA", "HOLY_LIGHT", "SEAL_OF_RIGHTEOUSNESS" }
+Data.CLASSES.PALADIN.startWeapons = { "DEVOTION_AURA", "HOLY_LIGHT", "SEAL_OF_RIGHTEOUSNESS", "HOLY_STRIKE" }
 for _, spellId in ipairs(Data.CLASSES.PALADIN.startWeapons) do Data.WEAPONS[spellId].cost = 0 end
-Data.CLASSES.PALADIN.spellPool = { "DEVOTION_AURA", "HOLY_LIGHT", "SEAL_OF_RIGHTEOUSNESS", "CONSECRATION", "HAMMER_OF_JUSTICE", "JUDGEMENT", "SEAL_OF_COMMAND", "HOLY_SHOCK", "HOLY_SHIELD", "DIVINE_FAVOR", "REPENTANCE" }
+Data.CLASSES.PALADIN.spellPool = { "DEVOTION_AURA", "HOLY_LIGHT", "SEAL_OF_RIGHTEOUSNESS", "HOLY_STRIKE", "CONSECRATION", "HAMMER_OF_JUSTICE", "JUDGEMENT", "SEAL_OF_COMMAND", "HOLY_SHOCK", "HOLY_SHIELD", "DIVINE_FAVOR", "REPENTANCE" }
 for _, focus in ipairs(Data.CLASS_FOCI.PALADIN) do focus.spellPool = Data.CLASSES.PALADIN.spellPool end
