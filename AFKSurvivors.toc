@@ -1,0 +1,69 @@
+## Interface: 16001
+## Title: |cffffd100AFK Survivor|r
+## Notes: WoW themed Survivor minigame for long flight paths and AFK breaks. Type /afs or /afksurvivors to play!
+## Author: Arroot
+## Version: 2.7.0
+## OptionalDeps: LibSharedMedia-3.0
+## SavedVariables: AFKSurvivorsDB
+## IconTexture: Interface\AddOns\AFKSurvivors\Media\AFKSurvivorEmblem
+
+Libs\embeds.xml
+Data.lua
+Classes/Warrior/Data.lua
+Classes/Warrior/Profile.lua
+Classes/Warrior/Gear.lua
+Classes/Mage/Data.lua
+Classes/Mage/Profile.lua
+Classes/Mage/Gear.lua
+Classes/Hunter/Data.lua
+Classes/Hunter/Profile.lua
+Classes/Hunter/Gear.lua
+Classes/Paladin/Data.lua
+Classes/Paladin/Profile.lua
+Classes/Paladin/Gear.lua
+Classes/Rogue/Data.lua
+Classes/Rogue/Profile.lua
+Classes/Rogue/Gear.lua
+Classes/Priest/Data.lua
+Classes/Priest/Profile.lua
+Classes/Priest/Gear.lua
+Classes/Warlock/Data.lua
+Classes/Warlock/Profile.lua
+Classes/Warlock/Gear.lua
+Classes/Shaman/Data.lua
+Classes/Shaman/Profile.lua
+Classes/Shaman/Gear.lua
+Classes/Druid/Data.lua
+Classes/Druid/Profile.lua
+Classes/Druid/Gear.lua
+ForeverGear.lua
+SpellReworkInit.lua
+Classes/Warrior/SpellData.lua
+Classes/Mage/SpellData.lua
+Classes/Hunter/SpellData.lua
+Classes/Paladin/SpellData.lua
+Classes/Rogue/SpellData.lua
+Classes/Priest/SpellData.lua
+Classes/Warlock/SpellData.lua
+Classes/Shaman/SpellData.lua
+Classes/Druid/SpellData.lua
+Classes/Warrior/Talents.lua
+Classes/Mage/Talents.lua
+Classes/Hunter/Talents.lua
+Classes/Paladin/Talents.lua
+Classes/Rogue/Talents.lua
+Classes/Priest/Talents.lua
+Classes/Warlock/Talents.lua
+Classes/Shaman/Talents.lua
+Classes/Druid/Talents.lua
+TalentAbilityLinks.lua
+ClassDataFinalize.lua
+Trees.lua
+Style.lua
+TreesUI.lua
+Engine.lua
+UI.lua
+Vendor.lua
+Filter.lua
+Leaderboard.lua
+AFKSurvivors.lua
