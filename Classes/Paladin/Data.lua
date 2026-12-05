@@ -73,5 +73,3 @@ Data.CLASS_TALENTS.PALADIN = {
 Data.RegisterSpellCopy("PALADIN", "HOLY_LIGHT", "FLASH_OF_LIGHT", "Flash of Light", "A quick flash of holy power that damages foes and restores health.", { icon = "Interface\\Icons\\Spell_Holy_FlashHeal", cooldown = 1.5, damage = 14, healOnCast = 5, perRank = { damage = 4, cooldownMult = 0.93 } })
 
 Data.RegisterSpellCopy("PALADIN", "HAMMER_OF_WRATH", "JUDGEMENT", "Judgement", "Judges the nearest enemy with holy power.", { icon = "Interface\\Icons\\Spell_Holy_RighteousFury", cooldown = 1.35, damage = 28, speed = 370, count = 1, pierce = 2, size = 15, perRank = { damage = 8, cooldownMult = 0.93 } })
-
-Data.RegisterSpellCopy("PALADIN", "RAPTOR_STRIKE", "HOLY_STRIKE", "Holy Strike", "A WoW Forever holy weapon strike.", { icon = "Interface\\Icons\\Spell_Holy_CrusaderStrike", cooldown = 1.15, damage = 24, radius = 90, arcWidth = 2.0, perRank = { damage = 7, cooldownMult = 0.94, radiusMult = 1.05 } })

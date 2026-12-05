@@ -22,6 +22,7 @@ Add("REPENTANCE", "Repentance", "spell_holy_prayerofhealing", "curse", 4.5, 10, 
 Add("HOLY_LIGHTS_VIGIL", "Holy Light's Vigil", "ability_paladin_judgementofthepure", "heal", 5, 0, { healAmount = 42, perRank = {}, rankExtras = {} })
 Add("SHIELDSWORN", "Shieldsworn", "spell_holy_devotionaura", "shield", 9, 24, { shieldAmount = 40, shieldDuration = 6, perRank = {}, rankExtras = {} })
 Add("UNSEALED_WRATH", "Unsealed Wrath", "spell_holy_auraoflight", "projectile_nearest", 2.2, 72, { forceCrit = true })
+Add("HOLY_STRIKE", "Holy Strike", "spell_holy_crusaderstrike", "slash", 1.15, 24, { radius = 90, arcWidth = 2.0, perRank = { damage = 7, cooldownMult = 0.94, radiusMult = 1.05 } })
 
 Data.CLASSES.PALADIN.startWeapon = "HOLY_LIGHT"
 Data.CLASSES.PALADIN.startWeapons = { "DEVOTION_AURA", "HOLY_LIGHT", "SEAL_OF_RIGHTEOUSNESS", "HOLY_STRIKE" }
